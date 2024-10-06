@@ -1,4 +1,4 @@
-**Create: Fly is a new innovative mod that copy's the functionality of Valkyrien Skies and Create Aeronautics and makes it 50x better!
+**Create: Fly is a new innovative mod that copy's the functionality of Valkyrien Skies and Create Aeronautics and makes it 50x better!**
 
 How you ask?
 
